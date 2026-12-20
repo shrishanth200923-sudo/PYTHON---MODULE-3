@@ -1,6 +1,6 @@
 # List Operations in Python: Sum of List Items
-## NAME: AAKASH.S
-## REGISTER NUMBER : 26013846
+# NAME: SHRISHANTH S
+## REGISTER NUMBER:212226240152
 ## 🎯 Aim
 To write a Python program that calculates the **sum of all elements** in a list.
 
