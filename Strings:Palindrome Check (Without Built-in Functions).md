@@ -1,6 +1,6 @@
 # Strings-Palindrome Check in Python (Without Built-in Functions)
-## NAME : AAKASH.S
-## REGISTER NUMBER : 26013846
+# NAME: SHRISHANTH S
+## REGISTER NUMBER:212226240152
 ## 🎯 Aim
 To write a Python program to check whether the string `"google"` is a **palindrome** or not, without using built-in palindrome checking functions.
 
