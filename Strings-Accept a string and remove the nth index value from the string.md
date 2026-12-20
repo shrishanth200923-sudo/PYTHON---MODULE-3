@@ -1,7 +1,7 @@
 # Module-3
 # 🧹 Strings-Remove Nth Index Character from a String
-## NAME : AAKASH.S
-## REGISTER NUMBER : 26013846
+# NAME: SHRISHANTH S
+## REGISTER NUMBER:212226240152
 ## 🎯 Aim
 To write a Python program that accepts a string and removes the character at a specified index.
 
