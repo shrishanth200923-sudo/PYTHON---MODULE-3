@@ -1,6 +1,6 @@
 # Regex in Python: Filter Words Without the Letter 'e'
-## NAME : AAKASH.S
-## REGISTER NUMBER : 26013846
+# NAME: SHRISHANTH S
+## REGISTER NUMBER:212226240152
 ## 🎯 Aim
 To write a Python program that filters out and returns all elements from a list **that do not contain the letter `'e'`**, using **regular expressions (regex)**.
 
