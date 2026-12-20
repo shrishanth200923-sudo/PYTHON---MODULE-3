@@ -1,6 +1,6 @@
 # Tuple in Python: Check Element Existence
-## NAME : AAKASH.S
-## REGISTER NUMBER : 26013846
+# NAME: SHRISHANTH S
+## REGISTER NUMBER:212226240152
 ## 🎯 Aim
 To write a Python program that checks if the element `'n'` and the element `8` exist within a given tuple.
 
